@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Toolkit</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">W</div>
+        <div>
+          <h1>Website Toolkit</h1>
+          <p>Your everyday website design tools</p>
+        </div>
+      </div>
+      <span class="version">2.0</span>
+    </header>
+
+    <nav class="tabs" aria-label="Toolkit">
+      <button class="tab active" data-tab="colors">Colors</button>
+      <button class="tab" data-tab="fonts">Fonts</button>
+      <button class="tab" data-tab="images">Images</button>
+    </nav>
+
+    <!-- COLORS -->
+
+    <section class="panel active" id="colors">
+      <div class="section-heading">
+        <h2>Color Picker</h2>
+        <p>Pick and save colors from websites.</p>
+      </div>
+
+      <div class="color-preview" id="colorPreview"></div>
+
+      <div class="color-main">
+        <div>
+          <span class="eyebrow">SELECTED HEX</span>
+          <strong id="hexValue">#2563EB</strong>
+        </div>
+        <button class="copy-btn" id="copyHex">Copy HEX</button>
+      </div>
+
+      <div class="format-grid">
+        <div class="format-card">
+          <span class="eyebrow">RGB</span>
+          <strong id="rgbValue">37, 99, 235</strong>
+          <button class="mini-copy" data-copy="rgbValue">Copy</button>
+        </div>
+        <div class="format-card">
+          <span class="eyebrow">HSL</span>
+          <strong id="hslValue">221, 83%, 53%</strong>
+          <button class="mini-copy" data-copy="hslValue">Copy</button>
+        </div>
+      </div>
+
+      <button class="primary-btn" id="pickPixel">
+        <span>◉</span> Pick Pixel Color
+      </button>
+
+      <button class="secondary-btn" id="pickElement">
+        Select Element Color
+      </button>
+
+      <div class="history-header">
+        <h3>Color History</h3>
+        <button class="text-btn" id="clearColors">Clear</button>
+      </div>
+
+      <div class="color-history" id="colorHistory">
+        <span class="empty-small">No saved colors yet.</span>
+      </div>
+    </section>
+
+    <!-- FONTS -->
+
+    <section class="panel" id="fonts">
+      <div class="section-heading">
+        <h2>Font Inspector</h2>
+        <p>Discover typography used on websites.</p>
+      </div>
+
+      <div class="font-preview">
+        <span class="eyebrow">FONT PREVIEW</span>
+        <div id="fontPreview">The quick brown fox</div>
+      </div>
+
+      <div class="details">
+        <div class="detail-row">
+          <span>Font family</span>
+          <strong id="fontFamily">Not selected</strong>
+        </div>
+        <div class="detail-row">
+          <span>Font size</span>
+          <strong id="fontSize">—</strong>
+        </div>
+        <div class="detail-row">
+          <span>Font weight</span>
+          <strong id="fontWeight">—</strong>
+        </div>
+        <div class="detail-row">
+          <span>Line height</span>
+          <strong id="lineHeight">—</strong>
+        </div>
+        <div class="detail-row">
+          <span>Letter spacing</span>
+          <strong id="letterSpacing">—</strong>
+        </div>
+      </div>
+
+      <button class="primary-btn" id="inspectFont">
+        T Inspect Website Font
+      </button>
+
+      <button class="secondary-btn" id="copyFont">
+        Copy CSS Properties
+      </button>
+
+      <div class="history-header">
+        <h3>Font History</h3>
+        <button class="text-btn" id="clearFonts">Clear</button>
+      </div>
+
+      <div class="font-history" id="fontHistory">
+        <span class="empty-small">No inspected fonts yet.</span>
+      </div>
+
+      <p class="hint" id="fontStatus">
+        Hover over text and click to inspect. Press ESC to cancel.
+      </p>
+    </section>
+
+    <!-- IMAGES -->
+
+    <section class="panel" id="images">
+      <div class="section-heading">
+        <h2>Image Downloader</h2>
+        <p>Find images from the current webpage.</p>
+      </div>
+
+      <div class="image-toolbar">
+        <strong id="imageCount">0 images found</strong>
+        <button class="text-btn" id="refreshImages">Refresh</button>
+      </div>
+
+      <div class="image-filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="img">IMG</button>
+        <button class="filter" data-filter="background">Backgrounds</button>
+      </div>
+
+      <div class="image-list" id="imageList">
+        <div class="empty-state">
+          <div class="empty-icon">▧</div>
+          <p>Scan the website to find images.</p>
+        </div>
+      </div>
+
+      <button class="primary-btn" id="scanImages">
+        Scan Website Images
+      </button>
+
+      <p class="hint">
+        Downloads are handled by Chrome. Some protected or inaccessible
+        images may not be downloadable.
+      </p>
+    </section>
+
+    <footer>
+      <span>Website Toolkit v2.0</span>
+      <span>Made for designers</span>
+    </footer>
+
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

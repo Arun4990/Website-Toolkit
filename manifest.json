@@ -1,0 +1,22 @@
+
+{
+  "manifest_version": 3,
+  "name": "Website Toolkit",
+  "short_name": "Website Toolkit",
+  "version": "2.0.0",
+  "description": "Pick colors, inspect fonts and download images from websites.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "storage",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Website Toolkit"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
